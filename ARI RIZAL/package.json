@@ -1,0 +1,23 @@
+{
+  "name": "ari-rizal",
+  "version": "1.0.0",
+  "description": "project_pertama",
+  "keywords": [
+    "array"
+  ],
+  "homepage": "https://github.com/ARIRIZALZALALUDIN/javaScript#readme",
+  "bugs": {
+    "url": "https://github.com/ARIRIZALZALALUDIN/javaScript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ARIRIZALZALALUDIN/javaScript.git"
+  },
+  "license": "ISC",
+  "author": "ari-rizal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
